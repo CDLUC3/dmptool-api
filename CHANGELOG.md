@@ -1,5 +1,8 @@
 # dmptool-api Changelog
 
+# 2026-12-01
+- Added note on where to go to create API client credentials in the Swagger UI documentation
+
 # 2026-11-24
 - Added HEAD route for .well-known/api-catalog
 
