@@ -17,7 +17,7 @@ export const v3SwaggerConfig: SwaggerOptions = {
 Welcome to the DMP Tool Rest API Swagger UI. Please use this page to test the different REST API endpoints while building your integration.
 
 **Note that this API test page does not run against the production API!**
-It is meant for testing and development purposes only. Any data you create will be available at <a href="${process.env.UI_DOMAIN || 'http://localhost:3000'}">https://dmptool.org/api/v3</a>.
+It is meant for testing and development purposes only. Any data you create will be available at <a href="${process.env.UI_DOMAIN || 'http://localhost:3000'}">${process.env.UI_DOMAIN || 'http://localhost:3000'}</a>.
 The production API is available at <a href="https://dmptool.org/api/v3">https://dmptool.org/api/v3</a>.
 
 ### 🔒 Authentication and Authorization Notes
