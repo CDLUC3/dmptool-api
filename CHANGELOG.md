@@ -1,5 +1,9 @@
 # dmptool-api Changelog
 
+# 2026-12-01
+- Added note on where to go to create API client credentials in the Swagger UI documentation
+- Added `UI_DOMAIN` environment variable to configure the URL of the DMP Tool UI for use in Swagger documentation links
+
 # 2026-11-24
 - Added HEAD route for .well-known/api-catalog
 
